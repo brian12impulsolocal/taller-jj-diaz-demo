@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Taller JJ Díaz en Arafo, Tenerife. Chapa, pintura, mecánica y tapicería.">
+  <meta name="theme-color" content="#0a0b0d">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Taller JJ Díaz | Arafo, Tenerife">
+  <meta property="og:description" content="Chapa, pintura, mecánica y tapicería. Tu vehículo, en buenas manos.">
+  <meta property="og:image" content="og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Taller JJ Díaz | Arafo, Tenerife">
+  <meta name="twitter:description" content="Chapa, pintura, mecánica y tapicería. Tu vehículo, en buenas manos.">
+  <meta name="twitter:image" content="og.png">
+  <title>Taller JJ Díaz | Arafo, Tenerife</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;0,900;1,800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header" id="inicio">
+    <a class="brand" href="#inicio" aria-label="Taller JJ Díaz, inicio">
+      <span class="brand-mark">JJ</span>
+      <span class="brand-name">TALLER <strong>JJ DÍAZ</strong></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span><span class="sr-only">Abrir menú</span></button>
+    <nav id="nav" aria-label="Navegación principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#trabajos">Trabajos</a>
+      <a href="#confianza">Confianza</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="header-call" href="tel:+34922514906"><span>LLAMAR</span> 922 51 49 06</a>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="kicker"><span></span>Taller de automoción en Arafo</p>
+        <h1 id="hero-title">Tu vehículo,<br><em>en buenas manos.</em></h1>
+        <p class="hero-services">Chapa <i>·</i> Pintura <i>·</i> Mecánica <i>·</i> Tapicería</p>
+        <p class="hero-intro">Atención directa para cuidar, reparar y devolverle a tu coche su mejor versión.</p>
+        <div class="hero-actions">
+          <a class="button button-red" href="#presupuesto">Pedir presupuesto <span aria-hidden="true">→</span></a>
+          <a class="button button-outline" href="tel:+34922514906"><span aria-hidden="true">☎</span> Llamar ahora</a>
+        </div>
+        <dl class="quick-facts">
+          <div><dt>Horario</dt><dd>L–V · 08:00–17:00</dd></div>
+          <div><dt>Ubicación</dt><dd>Arafo, Tenerife</dd></div>
+          <div><dt>Contacto</dt><dd>Atención directa</dd></div>
+        </dl>
+      </div>
+      <div class="hero-art" role="img" aria-label="Espacio visual para una fotografía real del taller JJ Díaz">
+        <div class="art-grid"></div>
+        <div class="photo-badge">ESPACIO PARA<br><strong>FOTO REAL</strong></div>
+        <div class="hero-monogram">JJ<span>DÍAZ</span></div>
+        <p>CHAPA · PINTURA · MECÁNICA</p>
+        <div class="diagonal"></div>
+      </div>
+      <a class="scroll-cue" href="#servicios"><span></span>Descubre el taller</a>
+    </section>
+
+    <section class="service-section section" id="servicios" aria-labelledby="services-title">
+      <div class="section-heading reveal">
+        <p class="kicker dark"><span></span>Servicios</p>
+        <h2 id="services-title">Un mismo taller.<br><em>Cuatro áreas de cuidado.</em></h2>
+        <p>Servicios confirmados en la ficha comercial pública del taller.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card reveal"><span class="service-number">01</span><div class="service-icon" aria-hidden="true">▰</div><h3>Chapa</h3><p>Trabajos de reparación de chapa y carrocería para recuperar la forma de tu vehículo.</p><a href="#presupuesto" data-service="Chapa">Consultar <span>↗</span></a></article>
+        <article class="service-card reveal"><span class="service-number">02</span><div class="service-icon" aria-hidden="true">✦</div><h3>Pintura</h3><p>Trabajos de pintura y acabado para devolver al vehículo una presencia cuidada.</p><a href="#presupuesto" data-service="Pintura">Consultar <span>↗</span></a></article>
+        <article class="service-card reveal"><span class="service-number">03</span><div class="service-icon" aria-hidden="true">◆</div><h3>Mecánica</h3><p>Revisión y reparación mecánica con atención directa a las necesidades de tu coche.</p><a href="#presupuesto" data-service="Mecánica">Consultar <span>↗</span></a></article>
+        <article class="service-card reveal"><span class="service-number">04</span><div class="service-icon" aria-hidden="true">▤</div><h3>Tapicería</h3><p>Trabajos de tapicería para cuidar y mejorar el interior de tu vehículo.</p><a href="#presupuesto" data-service="Tapicería">Consultar <span>↗</span></a></article>
+      </div>
+    </section>
+
+    <section class="work-section section" id="trabajos" aria-labelledby="work-title">
+      <div class="work-copy reveal">
+        <p class="kicker"><span></span>El trabajo habla</p>
+        <h2 id="work-title">Resultados que se ven.<br><em>Cuidado que se nota.</em></h2>
+        <p>Una galería preparada para incorporar fotografías reales del taller y sus trabajos antes de publicar la web definitiva.</p>
+        <a class="text-link" href="#presupuesto">Cuéntanos qué necesita tu coche <span>→</span></a>
+      </div>
+      <div class="gallery" aria-label="Galería de espacios reservados para trabajos reales">
+        <figure class="gallery-main reveal"><div class="gallery-placeholder"><span>01</span><strong>ANTES / DESPUÉS</strong><small>Fotografía de trabajo real</small></div><figcaption>Chapa y carrocería</figcaption></figure>
+        <figure class="reveal"><div class="gallery-placeholder red"><span>02</span><strong>ACABADOS</strong><small>Fotografía de trabajo real</small></div><figcaption>Pintura</figcaption></figure>
+        <figure class="reveal"><div class="gallery-placeholder light"><span>03</span><strong>DETALLE</strong><small>Fotografía de trabajo real</small></div><figcaption>Interior y tapicería</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="trust-section section" id="confianza" aria-labelledby="trust-title">
+      <div class="trust-heading reveal">
+        <p class="kicker dark"><span></span>Confianza local</p>
+        <h2 id="trust-title">La reputación se construye<br><em>trabajo a trabajo.</em></h2>
+      </div>
+      <div class="trust-layout">
+        <div class="reputation-card reveal">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <h3>Tus clientes son tu mejor carta de presentación.</h3>
+          <p>Este espacio está listo para mostrar valoraciones y testimonios reales en cuanto el taller autorice su uso.</p>
+          <span class="verification">Sin cifras ni opiniones inventadas</span>
+        </div>
+        <div class="trust-points">
+          <article class="reveal"><strong>01</strong><div><h3>Negocio local</h3><p>Ubicado en Arafo y presente en el directorio comercial municipal.</p></div></article>
+          <article class="reveal"><strong>02</strong><div><h3>Contacto directo</h3><p>Teléfono y WhatsApp para consultar cada caso de forma sencilla.</p></div></article>
+          <article class="reveal"><strong>03</strong><div><h3>Servicio completo</h3><p>Cuatro áreas de trabajo confirmadas para cuidar el vehículo.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-section section" id="presupuesto" aria-labelledby="quote-title">
+      <div class="quote-intro reveal">
+        <p class="kicker"><span></span>Presupuesto rápido</p>
+        <h2 id="quote-title">Cuéntanos qué le pasa<br><em>a tu vehículo.</em></h2>
+        <p>Completa los datos y prepararemos un mensaje de WhatsApp para enviarlo directamente al taller. Sin compromiso.</p>
+        <div class="contact-strip"><span>¿Prefieres llamar?</span><a href="tel:+34922514906">922 51 49 06</a></div>
+      </div>
+      <form class="quote-form reveal" id="quote-form" novalidate>
+        <div class="field"><label for="name">Nombre y apellidos <span>*</span></label><input id="name" name="name" type="text" autocomplete="name" placeholder="Tu nombre" required><small class="error"></small></div>
+        <div class="field"><label for="phone">Teléfono <span>*</span></label><input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="600 000 000" required><small class="error"></small></div>
+        <div class="form-row">
+          <div class="field"><label for="brand">Marca <span>*</span></label><input id="brand" name="brand" type="text" placeholder="Ej. Toyota" required><small class="error"></small></div>
+          <div class="field"><label for="model">Modelo <span>*</span></label><input id="model" name="model" type="text" placeholder="Ej. Corolla" required><small class="error"></small></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="plate">Matrícula <small>opcional</small></label><input id="plate" name="plate" type="text" autocapitalize="characters" placeholder="0000 ABC" maxlength="12"></div>
+          <div class="field"><label for="service">Tipo de servicio <span>*</span></label><select id="service" name="service" required><option value="">Selecciona</option><option>Chapa</option><option>Pintura</option><option>Mecánica</option><option>Tapicería</option><option>Varios / No estoy seguro</option></select><small class="error"></small></div>
+        </div>
+        <div class="field"><label for="problem">Describe el problema <span>*</span></label><textarea id="problem" name="problem" rows="5" placeholder="Cuéntanos brevemente qué ocurre o qué trabajo necesitas…" required></textarea><small class="error"></small></div>
+        <label class="privacy"><input id="privacy" type="checkbox" required><span>Acepto enviar estos datos voluntariamente por WhatsApp para solicitar información. <b>*</b></span></label>
+        <button class="button button-red submit-button" type="submit">Preparar solicitud por WhatsApp <span>→</span></button>
+        <p class="form-note">El formulario no guarda datos: prepara un mensaje para que tú decidas si enviarlo.</p>
+      </form>
+    </section>
+
+    <section class="location-section" id="contacto" aria-labelledby="location-title">
+      <div class="map-wrap"><iframe title="Mapa de Taller JJ Díaz en Arafo" src="https://www.google.com/maps?q=Calle%20Cruz%20del%20Valle%206%2C%20Arafo%2C%20Tenerife&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe><div class="map-tag">ARAFO · TENERIFE</div></div>
+      <div class="location-copy reveal">
+        <p class="kicker"><span></span>Ven a vernos</p>
+        <h2 id="location-title">Estamos en<br><em>Arafo.</em></h2>
+        <address><div><span>Dirección</span><strong>C/ Cruz del Valle, 6<br>38550 Arafo, Tenerife</strong></div><div><span>Horario</span><strong>Lunes a viernes<br>08:00–17:00</strong></div><div><span>Teléfono</span><strong><a href="tel:+34922514906">922 51 49 06</a><br><a href="tel:+34695839624">695 839 624</a></strong></div></address>
+        <div class="location-actions"><a class="button button-red" href="https://www.google.com/maps/dir/?api=1&destination=Calle+Cruz+del+Valle+6+Arafo+Tenerife" target="_blank" rel="noopener">Cómo llegar <span>↗</span></a><a class="button button-outline" href="https://wa.me/34695839624" target="_blank" rel="noopener">WhatsApp</a></div>
+        <p class="schedule-note">Horario según el directorio oficial de comercios de Arafo.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand"><span class="brand-mark">JJ</span><div><strong>TALLER JJ DÍAZ</strong><small>Chapa · Pintura · Mecánica · Tapicería</small></div></div>
+    <div class="footer-contact"><a href="tel:+34922514906">922 51 49 06</a><a href="https://wa.me/34695839624">695 839 624</a><span>Arafo, Tenerife</span></div>
+    <p>© <span id="year"></span> Taller JJ Díaz <span>·</span> Demo desarrollada por <strong>Impulso Local TF</strong></p>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/34695839624?text=Hola%2C%20quisiera%20pedir%20presupuesto%20para%20mi%20veh%C3%ADculo" target="_blank" rel="noopener" aria-label="Contactar con Taller JJ Díaz por WhatsApp"><span class="wa-icon">◖</span><span class="wa-text"><small>¿Hablamos?</small>WhatsApp</span></a>
+
+  <dialog id="success-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" type="button" aria-label="Cerrar">×</button>
+    <span class="dialog-check">✓</span>
+    <p class="kicker dark"><span></span>Solicitud preparada</p>
+    <h2 id="dialog-title">Todo listo para enviarla.</h2>
+    <p>Revisa el mensaje en WhatsApp y pulsa enviar para contactar con Taller JJ Díaz.</p>
+    <a class="button button-red" id="whatsapp-result" href="#" target="_blank" rel="noopener">Abrir WhatsApp <span>↗</span></a>
+  </dialog>
+</body>
+</html>
